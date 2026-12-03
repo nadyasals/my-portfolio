@@ -383,7 +383,7 @@ function App() {
 
 
               <a
-                href="/public/CV_ATS_NadyaSalsabila.pdf"
+                href="/CV_ATS_NadyaSalsabila.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="cv-button"
