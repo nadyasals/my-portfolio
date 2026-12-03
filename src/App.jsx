@@ -61,12 +61,12 @@ function App() {
 
     {
       id: 2,
-      title: "Skin Lesion Classification",
+      title: "Enhanced Skin Lesion Classification for Melanoma Detection Using EfficientNet-B3 and Convolutional Block Attention Module with Explainable AI",
       category: "Deep Learning / Explainable AI",
       description:
         "A skin lesion classification research project using deep learning and Explainable AI to support model transparency.",
       image: "/project/ICORIS.jpg",
-      // link: "https://ieeexplore.ieee.org/document/11665972",
+      link: "https://ieeexplore.ieee.org/document/11768834",
     },
     {
       id: 3,
@@ -383,7 +383,7 @@ function App() {
 
 
               <a
-                href="/CV_NadyaSalsabila.pdf"
+                href="/public/CV_ATS_NadyaSalsabila.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="cv-button"
